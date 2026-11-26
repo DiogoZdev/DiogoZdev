@@ -31,7 +31,7 @@
   <img src="https://skills-icons.vercel.app/api/icons?i=express" title="Express" />
   <img src="https://skills-icons.vercel.app/api/icons?i=java" title="Java" />
   <img src="https://skills-icons.vercel.app/api/icons?i=spring" title="Spring Boot" />
-  <img src="https://skills-icons.vercel.app/api/icons?i=go" title="GO" />
+  <img src="https://skills-icons.vercel.app/api/icons?i=vercel" title="Vercel" />
   <img src="https://skills-icons.vercel.app/api/icons?i=prisma" title="PrismaORM" />
   <img src="https://skills-icons.vercel.app/api/icons?i=postgresql" title="Postgres" />
   <img src="https://skills-icons.vercel.app/api/icons?i=mongodb" title="MongoDB" />
@@ -50,16 +50,26 @@
   <img src="https://skills-icons.vercel.app/api/icons?i=gcp" title="Google Cloud Platform" />
 </div>
 
-### My tools:
+### Dev setup:
 
 <div>
   <img src="https://skills-icons.vercel.app/api/icons?i=linux" title="Linux"/>
   <img src="https://skills-icons.vercel.app/api/icons?i=ubuntu" title="Ubuntu"/>
   <img src="https://skills-icons.vercel.app/api/icons?i=fedora" title="Fedora"/>
-  <img src="https://skills-icons.vercel.app/api/icons?i=vscode" title="vscode"/>
-  <img src="https://skills-icons.vercel.app/api/icons?i=apidog" title="apidog [api testing]"/>
+  <img src="https://skills-icons.vercel.app/api/icons?i=vscode" title="Vscode"/>
+  <img src="https://skills-icons.vercel.app/api/icons?i=insomnia" title="Insomnia [api testing]"/>
   <img src="https://skills-icons.vercel.app/api/icons?i=intellijidea" title="IntelliJ idea"/>
-  <img src="https://skills-icons.vercel.app/api/icons?i=figma" title="figma"/>
+  <img src="https://skills-icons.vercel.app/api/icons?i=figma" title="Figma"/>
+</div>
+
+### AI tools:
+
+<div>
+  <img src="https://skills-icons.vercel.app/api/icons?i=opencode" title="Opencode"/>
+  <img src="https://skills-icons.vercel.app/api/icons?i=deepseek" title="DeepSeek"/>
+  <img src="https://skills-icons.vercel.app/api/icons?i=claudecode" title="Claude code"/>
+  <img src="https://skills-icons.vercel.app/api/icons?i=gemini" title="Gemini"/>
+  <img src="https://skills-icons.vercel.app/api/icons?i=chatgpt" title="ChatGPT"/>
 </div>
 
 <br/>
